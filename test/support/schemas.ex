@@ -9,8 +9,8 @@ defmodule DataloaderLazyConnection.TestSchemas do
     import Ecto.Changeset
 
     schema "authors" do
-      field :name, :string
-      has_many :posts, DataloaderLazyConnection.TestSchemas.Post
+      field(:name, :string)
+      has_many(:posts, DataloaderLazyConnection.TestSchemas.Post)
       timestamps()
     end
 
@@ -29,10 +29,10 @@ defmodule DataloaderLazyConnection.TestSchemas do
     import Ecto.Changeset
 
     schema "posts" do
-      field :title, :string
-      field :body, :string
-      belongs_to :author, DataloaderLazyConnection.TestSchemas.Author
-      has_many :comments, DataloaderLazyConnection.TestSchemas.Comment
+      field(:title, :string)
+      field(:body, :string)
+      belongs_to(:author, DataloaderLazyConnection.TestSchemas.Author)
+      has_many(:comments, DataloaderLazyConnection.TestSchemas.Comment)
       timestamps()
     end
 
@@ -51,8 +51,8 @@ defmodule DataloaderLazyConnection.TestSchemas do
     import Ecto.Changeset
 
     schema "comments" do
-      field :body, :string
-      belongs_to :post, DataloaderLazyConnection.TestSchemas.Post
+      field(:body, :string)
+      belongs_to(:post, DataloaderLazyConnection.TestSchemas.Post)
       timestamps()
     end
 
